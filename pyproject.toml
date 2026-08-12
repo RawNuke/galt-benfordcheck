@@ -1,0 +1,21 @@
+# Author: RawNuke
+# Copyright (c) 2026 RawNuke. All rights reserved.
+
+[project]
+name = "benfordcheck"
+version = "1.0.0"
+description = "A zero-dependency CLI that screens a CSV column against Benford's Law"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "RawNuke" }]
+keywords = ["benford", "forensics", "cli", "csv"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+]
+
+[project.scripts]
+benfordcheck = "benfordcheck.__main__:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
